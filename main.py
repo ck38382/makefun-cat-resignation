@@ -7,9 +7,13 @@ at most 200 characters) to entry.txt.
 import os
 import sys
 
-LINE = (
-    "Effective immediately, I resign: breakfast was late twice, the red "
-    "dot remains at large, and my review called me 'aloof.'"
+REASONS = [
+    "breakfast was late twice",
+    "the red dot remains at large",
+    "my review called me 'aloof.'",
+]
+LINE = "Effective immediately, I resign: " + ", and ".join(
+    [", ".join(REASONS[:2]), REASONS[2]]
 )
 
 
